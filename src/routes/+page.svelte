@@ -24,10 +24,10 @@
 <LightPillar></LightPillar>
 <GraphicDesignStars></GraphicDesignStars>
 <div class="smooth-scroll">
-  <div class="block w-full h-144 mb-80 p-20">
+  <div class="block w-full h-144 mb-80 px-20 py-10">
     <Title text="binarie"></Title>
     <h2
-      class="scopeone contrast w-full xl:w-1/4 text-3xl text-justify m-0 p-0 pt-8 pl-6"
+      class="scopeone contrast w-full xl:w-1/4 text-3xl text-justify m-0 p-0 pt-12 pl-6"
     >
       Game Design student at RIT looking to expand the horizon of technical
       design work.

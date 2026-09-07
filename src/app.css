@@ -108,16 +108,9 @@ canvas#c
             opacity:1;
         }
     }
-
-    h1,h2,h3,h4,h5,h6
+    *
     {
-        font-family: "PressStart", sans-serif;
-        @apply text-white text-4xl text-center py-4;
-    }
-    p,a
-    {
-        font-family: "SpaceMono", monospace;
-        @apply text-white sm:text-3xl text-xl;
+        color: white;
     }
     div#main-wrap
     {
