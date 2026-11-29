@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { GraphicDesignStars, LightPillar } from "$lib";
   import favicon1 from "$lib/assets/SVG/0.svg";
   import favicon2 from "$lib/assets/SVG/1.svg";
 
@@ -15,7 +16,7 @@
     interval = setInterval(() => {
       currentFavicon = currentFavicon == 0 ? 1 : 0;
       activeFavicon = icoMap.get(currentFavicon) || favicon1;
-      console.log(activeFavicon);
+      // console.log(activeFavicon);
     }, 1000);
     return () => clearInterval(interval);
   });
@@ -25,4 +26,7 @@
   <link rel="icon" href={activeFavicon} />
   <title>Portfolio - binarie (Zach)</title>
 </svelte:head>
+
+<LightPillar></LightPillar>
+<GraphicDesignStars></GraphicDesignStars>
 {@render children()}

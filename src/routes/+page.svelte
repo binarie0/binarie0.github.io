@@ -21,8 +21,6 @@
   };
 </script>
 
-<LightPillar></LightPillar>
-<GraphicDesignStars></GraphicDesignStars>
 <div class="smooth-scroll">
   <div class="block w-full h-144 mb-80 px-20 py-10">
     <Title text="binarie"></Title>

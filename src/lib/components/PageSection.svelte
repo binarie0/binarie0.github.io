@@ -9,7 +9,7 @@
   };
 </script>
 
-<div id={title.toLowerCase().replaceAll(" ", "-")} class="m-0 mb-20">
+<div {id} class="m-0 mb-20">
   <h2
     class="ophelia lg:text-left text-5xl lg:text-7xl text-center hover-underline-animation left linker"
   >

@@ -15,9 +15,17 @@
 <div class="flex flex-row py-4 px-4"></div>
 <div class="flex flex-wrap">
   <Project
+    src="/media/msa.png"
+    srcAlt="The Legacy of Slavery in Maryland home page."
+    quicklink="https://losim.msa.maryland.gov/"
+    id="msa"
+    text="Maryland State Archives Various Projects - Website Design, Frontend Development"
+  ></Project>
+  <Project
     src="/media/bg1.png"
     srcAlt="The home page of Zero2."
     quicklink="https://meepking.itch.io/zero2"
+    // id="zero2"
     text="ZerO2 - UI, Music, and SFX"
   ></Project>
   <Project
