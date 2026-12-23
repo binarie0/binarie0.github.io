@@ -21,8 +21,6 @@
   };
 </script>
 
-<LightPillar></LightPillar>
-<GraphicDesignStars></GraphicDesignStars>
 <div class="smooth-scroll">
   <div class="block w-full h-144 mb-80 px-20 py-10">
     <Title text="binarie"></Title>
@@ -35,28 +33,28 @@
     <div
       class="bg-black-30 md:absolute md:right-30 flex flex-col text-right rounded-xl"
     >
-      <a href="#projects">
+      <a href="#projects" class="special">
         <h3
           class="text-center md:text-right ophelia md:bg-transparent text-5xl md:text-9xl contrast md:hover:translate-x-2 transition-all duration-200 linkappear p-0"
         >
           Projects
         </h3>
       </a>
-      <a href="https://www.linkedin.com/in/zayers1/">
+      <a href="https://www.linkedin.com/in/zayers1/" class="special">
         <h3
           class="text-center md:text-right ophelia md:bg-transparent text-5xl md:text-7xl contrast md:hover:translate-x-2 transition-all duration-200 linkappear p-0"
         >
           LinkedIn
         </h3>
       </a>
-      <a href="/resume.pdf">
+      <a href="/resume.pdf" class="special">
         <h3
           class="text-center md:text-right ophelia md:bg-transparent text-5xl md:text-7xl contrast md:hover:translate-x-2 transition-all duration-200 linkappear p-0"
         >
           Resume
         </h3>
       </a>
-      <a href="mailto:zach@binarie.dev">
+      <a href="mailto:zach@binarie.dev" class="special">
         <h3
           class="text-center md:text-right ophelia md:bg-transparent text-5xl md:text-7xl contrast md:hover:translate-x-2 transition-all duration-200 linkappear p-0"
         >
@@ -92,6 +90,7 @@
       <ExperienceSection
         title="Web Developer > Webmaster"
         startDate="January 2026"
+        endDate="December 2026"
         company="echoes VIP"
         companyLink="https://echoes-vip.org"
         location="Henrietta, NY"
@@ -104,6 +103,7 @@
         title="Teaching Assistant"
         company="Rochester Institute of Technology"
         startDate="August 2025"
+        endDate="December 2026"
         companyLink="https://www.rit.edu/computing/school-interactive-games-and-media"
         location="Henrietta, NY"
         description="Aided in developing lesson materials for first-year Interactive Games and Media students for IGME 105/106 with

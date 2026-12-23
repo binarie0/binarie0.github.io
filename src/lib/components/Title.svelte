@@ -28,30 +28,3 @@
   <span class="visually-hidden">{text}</span>
   <span aria-hidden="true">{currentText}</span>
 </h1>
-
-<style>
-  h1 {
-    display: block;
-    width: 40%;
-    height: 350px;
-    font-size: 400px;
-    font-family: "Ophelia", serif;
-    text-shadow: black 0.2rem 0.2rem 1rem;
-    pointer-events: none;
-    margin: 0;
-    padding: 0;
-    text-align: left;
-  }
-  h1 > span[aria-hidden="true"] {
-    pointer-events: all;
-  }
-  @media screen and (max-width: 1280px) {
-    h1 {
-      text-align: center;
-      width: 100%;
-      height: 80px;
-      font-size: 72px;
-      text-align: center;
-    }
-  }
-</style>

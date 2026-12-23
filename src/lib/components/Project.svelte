@@ -1,6 +1,7 @@
 <script lang="ts">
   import { Keyword, ProjectKeyword } from "$lib";
   let {
+    id = "",
     src = "",
     srcAlt = "",
     quicklink = "",
@@ -11,9 +12,20 @@
 
 <div class="sm:w-1/2 w-full pb-12 px-5">
   <div
-    class="rounded-2xl w-full bg-clip-border border-2 border-white overflow-clip relative"
+    class="rounded-2xl w-full bg-clip-border duration-200 border-2 border-white bg-black overflow-clip relative hover:scale-101"
   >
-    <img {src} alt={srcAlt} />
+    {#if id.length != 0}
+      <a href="work/{id}">
+        <img
+          {src}
+          alt={srcAlt}
+          class="hover:opacity-50 transition-opacity duration-200"
+        />
+      </a>
+    {:else}
+      <img {src} alt={srcAlt} />
+    {/if}
+
     <a href={quicklink} class="focus:*:*:opacity-90 focus:*:h-32">
       <div
         class="absolute -top-20 -right-10 transition-all hover:h-32 rotate-45 w-60 h-30 origin-bottom bg-white hover:*:opacity-90"

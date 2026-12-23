@@ -198,7 +198,7 @@
         uWaveCos: { value: waveCos },
       },
 
-      transparent: true,
+      transparent: false,
       depthWrite: false,
       depthTest: false,
     });
@@ -218,6 +218,7 @@
       renderer.dispose();
       material.dispose();
       geometry.dispose();
+
       killAnimation = true;
       canvas.remove();
     };
@@ -250,8 +251,8 @@
       const t = time;
       material.uniforms.uMouse.value = mousePosition;
       material.uniforms.uTime.value = t;
-      material.uniforms.uRotCos.value = Math.cos(t * 0.3);
-      material.uniforms.uRotSin.value = Math.sin(t * 0.3);
+      material.uniforms.uRotCos.value = Math.cos(t * 0.7);
+      material.uniforms.uRotSin.value = Math.sin(t * 0.7);
       renderer.render(scene, camera);
       lastTime = currentTime - (deltaTime % frameTime);
     }

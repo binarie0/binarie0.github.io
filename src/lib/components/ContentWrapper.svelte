@@ -1,8 +1,10 @@
 <script lang="ts">
-  let { children } = $props();
+  let { children, includeTransition = true } = $props();
 </script>
 
-<div class="main-content-transition"></div>
+{#if includeTransition}
+  <div class="main-content-transition"></div>
+{/if}
 <div class="main-content-wrap">
   {@render children()}
 </div>
