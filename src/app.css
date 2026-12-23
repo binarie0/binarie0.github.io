@@ -39,7 +39,7 @@
       text-align: center;
     }
   }
-a
+a:not(.special)
  {
     text-decoration: underline;
  }
