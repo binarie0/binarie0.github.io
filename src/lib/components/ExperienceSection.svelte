@@ -35,9 +35,9 @@
         {company}<span class="sr-only">(link opens in new window)</span>
       </a>
 
-      <span class="text-green-300"
-        ><span aria-hidden="true">//</span>{location}</span
-      >
+      <span class="text-green-300">
+        <span aria-hidden="true" class="text-green-300">//</span>{location}
+      </span>
     </h4>
     <h5
       class="scopeone 2xl:text-3xl text-xl 2xl:text-right text-left m-0 p-0 text-gray-400"

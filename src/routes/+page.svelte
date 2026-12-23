@@ -90,6 +90,7 @@
       <ExperienceSection
         title="Web Developer > Webmaster"
         startDate="January 2026"
+        endDate="December 2026"
         company="echoes VIP"
         companyLink="https://echoes-vip.org"
         location="Henrietta, NY"
@@ -102,6 +103,7 @@
         title="Teaching Assistant"
         company="Rochester Institute of Technology"
         startDate="August 2025"
+        endDate="December 2026"
         companyLink="https://www.rit.edu/computing/school-interactive-games-and-media"
         location="Henrietta, NY"
         description="Aided in developing lesson materials for first-year Interactive Games and Media students for IGME 105/106 with

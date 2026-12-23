@@ -1,14 +1,4 @@
 @import "tailwindcss";
-
-@font-face {
-    font-family: "PressStart";
-    src: url(/fonts/PressStart2P.ttf);
-}
-@font-face
-{
-    font-family: "SpaceMono";
-    src: url(/fonts/SpaceMono-Regular.ttf);
-}
 @font-face
 {
     font-family: 'OpheliaRegular';
@@ -16,16 +6,10 @@
 }
 @font-face
 {
-    font-family: 'Swansea';
-    src: url(/fonts/Swansea.ttf);
-}
-@font-face
-{
     font-family: 'ScopeOne';
     src: url(/fonts/ScopeOne-Regular.ttf);
 }
 
-    
   h1 {
     display: inline-block;
     width: 90%;
@@ -43,8 +27,9 @@
   }
   h1.small
   {
-    font-size: 150px;
+    font-size: 100px;
   }
+  
   @media screen and (max-width: 1280px) {
     h1 {
       text-align: center;
@@ -54,7 +39,10 @@
       text-align: center;
     }
   }
-
+a
+ {
+    text-decoration: underline;
+ }
 canvas#c
 {
     @apply fixed top-0 left-0 w-full h-full -z-20;
@@ -70,11 +58,6 @@ canvas#c
         font-family: 'OpheliaRegular', serif;
     }
 
-    .swansea
-    {
-        font-family: 'Swansea', sans-serif;
-    }
-
     .scopeone
     {
         font-family: 'ScopeOne', serif;
@@ -88,7 +71,26 @@ canvas#c
     {
         text-shadow: black 0.2rem 0.2rem 0.2rem;
     }
-
+    h2
+  {
+    @apply text-6xl py-4;
+    font-family: "OpheliaRegular";
+  }
+  h3
+  {
+    @apply text-5xl py-4 pl-4;
+    font-family: "OpheliaRegular";
+  }
+  h4, h5, h6
+  {
+    @apply text-4xl py-4 pl-8;
+    font-family: "OpheliaRegular";
+  }
+  p
+  {
+    @apply text-3xl;
+    font-family: "ScopeOne";
+  }
     .visually-hidden {
   position: absolute;
   width: 1px;
